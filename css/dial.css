@@ -28,6 +28,10 @@ section.has-dark-background, section.has-dark-background h1, section.has-dark-ba
   text-align: center;
 }
 
+.hcenter {
+  text-align: center;
+}
+
 #title-slide h1 {
   font-family: 'Raleway';
   font-optical-sizing: auto;
